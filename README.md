@@ -1,4 +1,7 @@
 # GS2_Pensamento Computacional e Automação com Python
+
+feito por: Leticia Giordani villegas - RM564028, Sarah Sayako Trolezi - RM563841 1CCR e Giovanna Aparecida Gonçalves Pavesi Botero - RM562018 1CCPQ
+
 # Sistema de Orientação de Carreiras
 
 # Video de demonstração de uso
