@@ -1,6 +1,9 @@
 # GS2_Pensamento Computacional e Automação com Python
 # Sistema de Orientação de Carreiras
 
+#Video de demonstração de uso
+https://youtu.be/fNMBnY-PWhs?si=pNZXXGUIyRGT7--g
+
 # Descrição do Projeto:
 
 Uma aplicação Python desenvolvida para auxiliar profissionais e estudantes na identificação de carreiras adequadas ao seu perfil de competências. O sistema analisa habilidades técnicas e comportamentais do usuário e fornece recomendações personalizadas de carreiras, além de planos de desenvolvimento para alcançar os objetivos profissionais.
