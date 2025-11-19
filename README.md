@@ -1,7 +1,8 @@
 # GS2_Pensamento Computacional e Automação com Python
 # Sistema de Orientação de Carreiras
 
-#Video de demonstração de uso
+# Video de demonstração de uso
+
 https://youtu.be/fNMBnY-PWhs?si=pNZXXGUIyRGT7--g
 
 # Descrição do Projeto:
