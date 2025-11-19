@@ -26,7 +26,7 @@ Propósito
 Como Executar:
 baixar projeto pelo gitbash:
 ```
-git clone  https://github.com/LeticiaGiVi/GS2_Pensamento_Computacional_e_Automa-o_com_Python.git
+git clone  https://github.com/LeticiaGiVi/GS2_Pensamento_Computacional_e_Automacao_com_Python.git
 ```
 para abrir o projeto:
 ```
@@ -39,7 +39,7 @@ code .
 E execute o programa:
 
     Criar Perfil → Adicionar Competências → Ver Recomendações → Gerar Plano de Desenvolvimento
-
+    
 
 # Classes Principais
 1. Skill
